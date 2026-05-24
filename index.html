@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Geometry Dash</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      background: #0f0f1a;
+      color: #eee;
+      font-family: system-ui, sans-serif;
+    }
+    canvas {
+      border: 2px solid #333;
+      background: #1a1a2e;
+      display: block;
+    }
+    p { font-size: 14px; color: #aaa; }
+    #status { font-size: 18px; min-height: 1.5em; }
+  </style>
+</head>
+<body>
+  <canvas id="game" width="800" height="400"></canvas>
+  <p>자동 전진 · Space 점프 · R 재시작</p>
+  <div id="status"></div>
+  <script type="module" src="src/game.js"></script>
+</body>
+</html>
